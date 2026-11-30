@@ -5,7 +5,7 @@
     "audit": "bun audit --ignore GHSA-fc5q-39xc-vjpf"
   },
   "devDependencies": {
-    "markdownlint-cli2": "0.24.0"
+    "markdownlint-cli2": "0.24.1"
   },
   "overrides": {
     "katex": "^0.18.2",
