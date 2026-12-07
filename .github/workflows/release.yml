@@ -67,7 +67,7 @@ jobs:
         run: cargo llvm-cov
 
       - name: Install security audit tool
-        uses: taiki-e/install-action@v2.90.5
+        uses: taiki-e/install-action@v2.90.8
         with:
           tool: cargo-audit
 
