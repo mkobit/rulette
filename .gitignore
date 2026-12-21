@@ -20,3 +20,4 @@
 !.sbx/
 !.sbx/kit/
 !.sbx/kit/check-runtime.sh
+.scratch/
