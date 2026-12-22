@@ -1,3 +1,5 @@
+# Rulette is paused: a limit of 0 stops version updates but keeps security updates.
+# When work resumes, restore the limits: cargo 10, github-actions 5, bun 5.
 version: 2
 updates:
   - package-ecosystem: cargo
@@ -7,7 +9,7 @@ updates:
       day: monday
     cooldown:
       default-days: 14
-    open-pull-requests-limit: 10
+    open-pull-requests-limit: 0
     groups:
       cargo-dependencies:
         patterns:
@@ -23,7 +25,7 @@ updates:
       day: monday
     cooldown:
       default-days: 14
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     groups:
       github-actions:
         patterns:
@@ -39,7 +41,7 @@ updates:
       day: monday
     cooldown:
       default-days: 14
-    open-pull-requests-limit: 5
+    open-pull-requests-limit: 0
     groups:
       bun-dependencies:
         patterns:

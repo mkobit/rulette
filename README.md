@@ -19,6 +19,7 @@ Two capabilities remain distinct: Rulette fails on conversion loss unless `--all
 ## When to resume
 
 Resume if there is a real need to transform skill content that templates and current tools cannot do well.
+Restore the Dependabot limits in `.github/dependabot.yml`.
 Keep the scope to native files in, a build directory or tar stream out, and an error on loss.
 Do not try to match the number of tools that Rulesync supports.
 
