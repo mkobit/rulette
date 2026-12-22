@@ -9,7 +9,8 @@ It can also read and write [Agent Plugins](https://agent-plugins.org/specificati
 
 ## Why it is paused
 
-- [Agent Plugins 1.1](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.1.0.md) adds portable hooks to skills and MCP servers, which removes much of the need for one manifest per tool.
+- [Agent Plugins 1.1](https://github.com/agentplugins/agent-plugins-spec/blob/main/spec/1.1.0.md) adds portable hooks to skills and MCP servers, so one manifest could serve many tools as support grows.
+  Support is incomplete: on 2026-12-22, [Codex rejected 1.1 packages](https://github.com/openai/codex/issues/68670) and Claude Code ignored the portable hooks.
 - [Rulesync](https://github.com/dyoshikawa/rulesync) converts many more tools and can write to a separate build directory.
 - The dotfiles that motivated this project already build, install, and pin their plugins without a converter.
 
