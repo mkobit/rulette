@@ -1,5 +1,11 @@
 # Rulette context
 
+## Project status
+
+Rulette is paused since 2026-12-22, and unfinished Beads are deferred on purpose.
+Do not start or undefer work unless the user asks for that work.
+See [README.md](README.md) for the reason and the conditions to resume.
+
 ## Hard constraints
 
 The binary must be fully static with no runtime dependencies.
